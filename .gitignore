@@ -1,0 +1,8 @@
+*.pdf
+*.bak
+私用/
+_tmp/
+课件/
+*骨架.md
+__pycache__/
+_待读.md
