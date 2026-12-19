@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="260" viewBox="0 0 500 260">
-<rect x="0" y="0" width="500" height="260" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="410" height="260" viewBox="0 0 410 260">
+<rect x="0" y="0" width="410" height="260" fill="#ffffff"/>
 <rect x="10" y="72" width="56" height="49" rx="7" fill="#1F5FBF" fill-opacity="0.14"/>
 <rect x="118" y="6" width="65" height="58" rx="7" fill="#1F5FBF" fill-opacity="0.14"/>
 <rect x="226" y="51" width="102" height="29" rx="7" fill="#D43D3D" fill-opacity="0.14"/>
@@ -13,8 +13,5 @@
   <text x="305" y="205" font-family="Arial" font-size="15">+</text>
   <text x="323" y="205" font-family="Arial" font-size="15">2</text>
   <text x="338" y="205" font-family="Arial" font-size="15"><tspan fill="#1F5FBF">CH₃O</tspan><tspan fill="#D43D3D">H</tspan></text>
-  <text x="405" y="205" font-family="Arial" font-size="15">+</text>
-  <text x="423" y="205" font-family="Arial" font-size="15">2</text>
-  <text x="438" y="205" font-family="Arial" font-size="15"><tspan fill="#1F5FBF">CH₃O</tspan><tspan fill="#D43D3D">H</tspan></text>
 </g>
 </svg>
