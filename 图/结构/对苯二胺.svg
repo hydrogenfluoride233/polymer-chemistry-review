@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="135px" height="70px" viewBox="0 0 135 70" style="background-color: #ffffff00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" >
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3279.39,1122.44 L 3259.59,1111.01 L 3514.92,963.593 L 3514.92,986.455 L 3279.39,1122.44 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3323.94,1153.88 L 3314.04,1136.73 L 3509.97,1023.61 L 3519.87,1040.75 L 3323.94,1153.88 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3279.39,1394.41 L 3269.49,1400.12 L 3259.59,1394.41 L 3259.59,1111.01 L 3279.39,1122.44 L 3279.39,1394.41 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3514.92,1530.39 L 3514.92,1553.26 L 3269.49,1411.56 L 3269.49,1400.12 L 3279.39,1394.41 L 3514.92,1530.39 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3519.87,1476.09 L 3509.97,1493.24 L 3314.04,1380.12 L 3323.94,1362.97 L 3519.87,1476.09 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3750.45,1394.41 L 3770.25,1405.84 L 3514.92,1553.26 L 3514.92,1530.39 L 3750.45,1394.41 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3750.45,1122.44 L 3760.35,1116.72 L 3770.25,1122.44 L 3770.25,1405.84 L 3750.45,1394.41 L 3750.45,1122.44 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3700.95,1145.3 L 3720.75,1145.3 L 3720.75,1371.55 L 3700.95,1371.55 L 3700.95,1145.3 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3514.92,986.455 L 3514.92,963.593 L 3760.35,1105.29 L 3760.35,1116.72 L 3750.45,1122.44 L 3514.92,986.455 Z " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 102.915 16.127)" font-style="normal" font-weight="normal" font-size="180px" font-family="Arial" >
+NH</text>
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 124.582 19.377)" font-style="normal" font-weight="normal" font-size="135px" font-family="Arial" >
+2</text>
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3896.95,1026.43 L 3906.85,1043.57 L 3770.25,1122.44 L 3760.35,1116.72 L 3760.35,1105.29 L 3896.95,1026.43 Z " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 4.01429 63.3603)" font-style="normal" font-weight="normal" font-size="180px" font-family="Arial" >
+H</text>
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 14.8476 66.6103)" font-style="normal" font-weight="normal" font-size="135px" font-family="Arial" >
+2</text>
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 21.1043 63.3603)" font-style="normal" font-weight="normal" font-size="180px" font-family="Arial" >
+N</text>
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -225.484 -71)" d="M 3125.87,1494.47 L 3115.97,1477.33 L 3259.59,1394.41 L 3269.49,1400.12 L 3269.49,1411.56 L 3125.87,1494.47 Z " />
+</svg>
