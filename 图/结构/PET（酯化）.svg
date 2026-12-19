@@ -1,0 +1,45 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="234px" height="135px" viewBox="0 0 234 135" style="background-color: #ffffff00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" >
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3223.44,1585.98 L 3203.64,1574.54 L 3458.98,1427.13 L 3458.98,1449.99 L 3223.44,1585.98 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3267.99,1617.41 L 3258.09,1600.26 L 3454.03,1487.14 L 3463.93,1504.29 L 3267.99,1617.41 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3223.44,1857.94 L 3213.54,1863.66 L 3203.64,1857.94 L 3203.64,1574.54 L 3223.44,1585.98 L 3223.44,1857.94 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3458.98,1993.93 L 3458.98,2016.79 L 3213.54,1875.09 L 3213.54,1863.66 L 3223.44,1857.94 L 3458.98,1993.93 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3463.93,1939.63 L 3454.03,1956.78 L 3258.09,1843.65 L 3267.99,1826.51 L 3463.93,1939.63 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3694.51,1857.94 L 3714.31,1869.38 L 3458.98,2016.79 L 3458.98,1993.93 L 3694.51,1857.94 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3694.51,1585.98 L 3704.41,1580.26 L 3714.31,1585.98 L 3714.31,1869.38 L 3694.51,1857.94 L 3694.51,1585.98 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3645.01,1608.84 L 3664.81,1608.84 L 3664.81,1835.08 L 3645.01,1835.08 L 3645.01,1608.84 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3458.98,1449.99 L 3458.98,1427.13 L 3704.41,1568.83 L 3704.41,1580.26 L 3694.51,1585.98 L 3458.98,1449.99 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3949.84,1427.13 L 3949.84,1449.99 L 3714.31,1585.98 L 3704.41,1580.26 L 3704.41,1568.83 L 3949.84,1427.13 Z " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 137.289 61.5633)" font-style="normal" font-weight="normal" font-size="180px" font-family="Arial" >
+O</text>
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 4113.23,1521.46 L 4103.33,1538.61 L 3949.84,1449.99 L 3949.84,1427.13 L 4113.23,1521.46 Z " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 116.836 26.1383)" font-style="normal" font-weight="normal" font-size="180px" font-family="Arial" >
+O</text>
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3915.19,1267.19 L 3934.99,1267.19 L 3934.99,1452.85 L 3915.19,1452.85 L 3915.19,1267.19 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3964.69,1267.19 L 3984.49,1267.19 L 3984.49,1452.85 L 3964.69,1452.85 L 3964.69,1267.19 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 2968.11,2016.79 L 2968.11,1993.93 L 3203.64,1857.94 L 3213.54,1863.66 L 3213.54,1875.09 L 2968.11,2016.79 Z " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 3.73889 85.18)" font-style="normal" font-weight="normal" font-size="180px" font-family="Arial" >
+HO</text>
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 2811.27,1926.24 L 2821.17,1909.09 L 2968.11,1993.93 L 2968.11,2016.79 L 2811.27,1926.24 Z " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 35.0257 120.605)" font-style="normal" font-weight="normal" font-size="180px" font-family="Arial" >
+O</text>
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 3002.76,2189.39 L 2982.96,2189.39 L 2982.96,1991.07 L 3002.76,1991.07 L 3002.76,2189.39 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 2953.26,2189.39 L 2933.46,2189.39 L 2933.46,1991.07 L 2953.26,1991.07 L 2953.26,2189.39 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 4440.7,1427.13 L 4440.7,1449.99 L 4287.65,1538.36 L 4277.75,1521.21 L 4440.7,1427.13 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 4686.13,1568.83 L 4686.13,1591.69 L 4440.7,1449.99 L 4440.7,1427.13 L 4686.13,1568.83 Z " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 198.647 49.755)" font-style="normal" font-weight="normal" font-size="180px" font-family="Arial" >
+O</text>
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 4833.7,1483.63 L 4843.6,1500.78 L 4686.13,1591.69 L 4686.13,1568.83 L 4833.7,1483.63 Z " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 219.516 61.5633)" font-style="normal" font-weight="normal" font-size="180px" font-family="Arial" >
+H</text>
+<path stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 5085.02,1515.73 L 5075.12,1532.87 L 5020.16,1501.14 L 5030.06,1483.99 L 5085.02,1515.73 Z " />
+<path stroke="#000000" stroke-width="20" fill="none" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 4942.18,967.032 L 5049.38,967.032 " />
+<path stroke="#000000" stroke-width="20" fill="none" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 5049.38,967.032 L 5049.38,2445.55 " />
+<path stroke="#000000" stroke-width="20" fill="none" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 5049.38,2445.55 L 4942.18,2445.55 " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.0833333 0 0 0.0833333 217.673 131.247)" font-style="italic" font-weight="normal" font-size="135px" font-family="Times New Roman" >
+n</text>
+<path stroke="#000000" stroke-width="20" fill="none" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 2982.76,2445.55 L 2875.56,2445.55 " />
+<path stroke="#000000" stroke-width="20" fill="none" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 2875.56,2445.55 L 2875.56,967.032 " />
+<path stroke="#000000" stroke-width="20" fill="none" transform="matrix(0.0833333 0 0 0.0833333 -206.484 -76)" d="M 2875.56,967.032 L 2982.76,967.032 " />
+</svg>
